@@ -1,3 +1,6 @@
+appium 을 selenium 이나 webdriverio 라이브러리 사용 없이 자체 라이브러리로
+피씨 웹브라우저 제어 가능한지요? 
+
 네, **이론적으로는 가능하지만 현실적으로는 거의 불가능에 가깝습니다**.
 왜냐하면 Appium 자체에는 **테스트 스크립트를 작성하고 실행할 클라이언트 라이브러리**가 없고,
 오직 **WebDriver 프로토콜(HTTP/JSON Wire Protocol, W3C WebDriver)** 서버 역할만 하기 때문입니다.
